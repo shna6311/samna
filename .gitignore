@@ -1,0 +1,62 @@
+# Obsidian .gitignore
+
+# Obsidian workspace files (personal settings)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian cache
+.obsidian/cache
+
+# Plugins cache
+.obsidian/plugins/*/data.json
+
+# Obsidian trash
+.trash/
+
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows system files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+
+# Linux system files
+*~
+.directory
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Smart markdown template cache
+.smtcmp_json_db/
+.smtcmp_vector_db.tar.gz
+
+# Node modules (if using any Obsidian plugins development)
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
